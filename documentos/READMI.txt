@@ -1,0 +1,10 @@
+DESCRIPCION DE LA ACTIVIDAD
+Esta actividad consiste en el uso de comandos Linux para crear directorios,descargar archivos desde Internet, editar textoscin Vim y consumir APIs publicas.'
+
+COMANDOS USADOS
+-mkdir:
+-wget:
+-curl:
+-vim / vi:
+- tar:
+
